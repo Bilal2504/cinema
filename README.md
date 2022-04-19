@@ -15,5 +15,10 @@ npm run serve
 npm run build
 ```
 
+### Version Node
+```
+Version Node 14.17.6
+```
+
 ### Customize configuration
 See [Configuration Reference](https://cli.vuejs.org/config/).
